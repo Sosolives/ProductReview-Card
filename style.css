@@ -1,0 +1,92 @@
+* {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  max-width: 1200px;
+  margin: 0 auto;  
+ 
+}
+body {
+    background-color: hsl(30, 38%, 92%);
+   padding: 70px 300px;
+   
+}
+.container {
+    max-width: 1440px;
+    margin: 0 auto;
+   background-color: hsl(0, 0%, 100%);
+   border-radius: 10px;
+}
+
+.page {
+    display: flex;
+    max-width:1440px ;
+   
+}
+.image {
+    width: 300px; 
+    height: auto; 
+    border-radius: 10px 0px 0px 10px;"
+}
+
+.perfume {
+    font-size: 18px;
+    color: hsl(228, 12%, 48%);
+     padding: 15px;
+}
+.gabrielle {
+    font-size: 37px;
+    color:  hsl(212, 21%, 14%);
+    padding: 15px ;
+    font-family: "Fraunces";
+}
+.floral {
+    font-size: 16px;
+    color: hsl(228, 12%, 48%);
+    padding: 15px;
+    
+}
+.price {
+    font-size: 35px;
+    font-family: "Fraunces";
+    font-weight: bold;
+    color: hsl(158, 36%, 37%);
+    padding: 15px;
+}
+.price span {
+    font-size: 16px;
+    color: hsl(228, 12%, 48%);
+    text-decoration: line-through ;
+    padding: 15px;
+}
+.cart {
+    display: flex;
+    color: hsl(0, 0%, 100%);
+    padding: 15px;
+    background-color: hsl(158, 42%, 18%);
+    border-radius: 10px;
+    max-width: 200px;
+}
+@media (max-width: 720px) {
+body {
+    padding: 150px 10px;}
+    .page {flex-direction: column;}
+    .image {
+        width:100%;
+        border-radius: 10px 10px 0px 0px;
+    }
+    .perfume,
+    .gabrielle,
+    .floral,
+    .price {
+        padding-left: 60px;
+        padding-right: 60px;
+    }
+    .cart {
+        max-width: 70%;
+        justify-content: center;
+    }
+}
+
+
